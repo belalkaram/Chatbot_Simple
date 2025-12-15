@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Realtime Chat",
+  "description": "A simple Client-Server chat application using React, Node.js, Socket.IO, and Google Gemini API.",
+  "requestFramePermissions": []
+}
